@@ -1,1 +1,1 @@
-a sample springboot app any new pocs
+a sample springboot app for any new pocs
