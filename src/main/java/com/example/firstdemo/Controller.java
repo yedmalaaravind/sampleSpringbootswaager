@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RequestMethod;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.Operation;
 
 @RestController
 @RequestMapping("/")
@@ -15,7 +15,7 @@ public class Controller {
 	
 	
 	@RequestMapping(value="/get",method=RequestMethod.GET)
-	@ApiOperation(value = "Get a patient notes for the given patient.", notes = "")
+	@Operation(summary = "Get a patient notes for the given patient.")
 	public String get(@RequestParam(value = "patient_id", required = false) Integer patient_id) {
 		
 		
@@ -42,3 +42,4 @@ public class Controller {
 	}
 
 }
+
